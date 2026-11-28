@@ -10,10 +10,6 @@ next mask, or open your palm to scatter it into particles.
 
 
 
-Recreated from a reference video, with my own design for how it is wired.
-
-
-
 \## Controls
 
 | Gesture | What happens |
