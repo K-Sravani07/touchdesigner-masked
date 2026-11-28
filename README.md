@@ -74,8 +74,6 @@ This repository leaves out the 3D masks and the MediaPipe plugin (size and licen
 
 \## Credits
 
-\- Idea and reference video: \[add the creator's name and link]
-
 \- MediaPipe TouchDesigner plugin: Torin Blankensmith, https://github.com/torinmb/mediapipe-touchdesigner
 
 \- 3D masks (Sketchfab). The 3D models are \*\*not\*\* included in this repository.
